@@ -30,6 +30,13 @@ Experimental observations indicate that structured initialization can improve co
 
 Developed collaboratively as part of the Deep Learning course at the Technion.
 
+## Requirements
+
+- Python 3
+- NVIDIA GPU with CUDA support
+- PyTorch with CUDA
+- Hugging Face Diffusers and Transformers
+- NumPy, SciPy, Torchvision, Matplotlib and Pillow
 
 ## Utils
 Our model works with ``512x512`` images and matching masks. To create the required inputs we provided two utility programs:
