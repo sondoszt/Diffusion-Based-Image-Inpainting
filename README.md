@@ -1,4 +1,34 @@
-explaination how to run our code
+# Diffusion-Based Image Inpainting
+
+## Project Overview
+
+A Deep Learning academic team project developed at the Technion – Israel Institute of Technology.
+
+This project explores text-guided image inpainting using Stable Diffusion 2-base, comparing a baseline diffusion pipeline with a custom context-aware initialization strategy designed to improve structural and texture consistency in masked image regions.
+
+## Key Features
+
+- Baseline diffusion-based image inpainting pipeline.
+- Context-aware initialization using neighboring pixel information.
+- Text-guided image generation and object replacement.
+- Interactive mask creation and image preprocessing.
+- Automated batch processing of image-mask-prompt combinations.
+- Qualitative evaluation across more than 70 image–mask pairs.
+
+## Technologies
+
+Python, PyTorch, Stable Diffusion, Hugging Face Diffusers, Transformers, NumPy, SciPy, Matplotlib and Pillow.
+
+## Results
+
+Experimental observations indicate that structured initialization can improve contextual consistency in some images. Results vary depending on mask geometry, prompts and generation parameters, with trade-offs between visual realism and structural coherence.
+
+## Authors
+
+- Sondos Zbedat
+- Dvash Abarbanel
+
+Developed collaboratively as part of the Deep Learning course at the Technion.
 
 
 ## Utils
